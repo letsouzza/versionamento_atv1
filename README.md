@@ -26,3 +26,6 @@ O objetivo desse atividade é realizar funções e cálculos de porcentagem, uti
 
 3° Criando a função `acrescimo_percentual` realiza o acréscimo do valor percentual no valor original. Utilizando branch "teste_acrescimo_percentual"
 ![alt text](/imagens/etapa_3.png)
+
+4° Criando a função `desconto_percentual` realiza o desconto do valor percentual no valor original. Utilizando branch "teste_desconto_percentual"
+![alt text](/imagens/etapa_4.png)
