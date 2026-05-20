@@ -13,6 +13,13 @@ O objetivo desse atividade é realizar funções e cálculos de porcentagem, uti
 
 ### Tecnologias Utilizadas 
 ![Python](https://img.icons8.com/color/48/python--v2.png) 
-![Python](https://img.icons8.com/pulsar-color/48/markdown.png)
-![Python](https://img.icons8.com/color/48/git.png)
-![Python](https://img.icons8.com/fluency/48/jupyter.png)
+![Markdown](https://img.icons8.com/pulsar-color/48/markdown.png)
+![Git](https://img.icons8.com/color/48/git.png)
+![JupyterNotebook](https://img.icons8.com/fluency/48/jupyter.png)
+
+### Etapas 
+1° Cálculo simples de porcentagens já pré-definidas 
+![alt text](/imagens/etapa_1.png)
+
+2° Criando a função `calculo_porcentagem` que realiza o cálculo de porcentagem de qualquer valor
+![alt text](/imagens/etapa_2.png)
